@@ -1,0 +1,11 @@
+D:\ВТ\M40331\M40331.Domain\bin\Debug\net8.0\M40331.Domain.deps.json
+D:\ВТ\M40331\M40331.Domain\bin\Debug\net8.0\M40331.Domain.dll
+D:\ВТ\M40331\M40331.Domain\bin\Debug\net8.0\M40331.Domain.pdb
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.AssemblyInfoInputs.cache
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.AssemblyInfo.cs
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.csproj.CoreCompileInputs.cache
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.dll
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\refint\M40331.Domain.dll
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\M40331.Domain.pdb
+D:\ВТ\M40331\M40331.Domain\obj\Debug\net8.0\ref\M40331.Domain.dll

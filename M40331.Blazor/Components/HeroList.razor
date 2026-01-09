@@ -1,0 +1,99 @@
+﻿@implements IDisposable
+@rendermode InteractiveServer
+@using M40331.Blazor.Services
+
+<h3>HeroList</h3>
+
+@if (ProductService.Products == null)
+{
+            <p>Данные загружаются...</p>
+}
+else if (!ProductService.Products.Any())
+{
+            <p>Нет данных для отображения</p>
+            <p>Всего элементов: @ProductService.Products.Count()</p>
+}
+else
+{
+            <p>Всего элементов: @ProductService.Products.Count()</p>
+
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Название</th>
+                        <th>Описание</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+            @foreach (var item in ProductService.Products)
+            {
+                                <tr>
+                                    <td>@item.Id</td>
+                                    <td>@item.Name</td>
+                                    <td>@item.Description</td>
+                                    <td>
+                             <button class="btn btn-outline-dark" 
+                @onclick="@(() => {
+            Console.WriteLine($"Кнопка нажата для ID: {item.Id}");
+            OnHeroSelected(item.Id);
+        })">
+            Подробно
+        </button>
+                                    </td>
+                                </tr>
+            }
+                </tbody>
+            </table>
+}
+
+<div>
+    <p>Текущая страница: @ProductService.CurrentPage</p>
+    <p>Всего страниц: @ProductService.TotalPages</p>
+</div>
+
+
+
+
+@code {
+    [CascadingParameter]
+    IProductService<Domain.Entities.Hero> ProductService { get; set; }
+
+    protected override void OnParametersSet()
+    {
+        ProductService.ListChanged += StateHasChanged;
+    }
+    [Parameter]
+    public EventCallback<int> HeroSelected { get; set; }
+
+
+
+    public async Task OnHeroSelected(int id)
+    {
+        Console.WriteLine($"Выбран герой с ID: {id}");
+        Console.WriteLine($"HeroSelected.HasDelegate: {HeroSelected.HasDelegate}");
+
+        if (HeroSelected.HasDelegate)
+        {
+            try
+            {
+                await HeroSelected.InvokeAsync(id);
+                Console.WriteLine($"Событие успешно вызвано для ID: {id}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Ошибка при вызове HeroSelected: {ex.Message}");
+            }
+        }
+        else
+        {
+            Console.WriteLine("Нет обработчиков для HeroSelected");
+        }
+    }
+
+    public void Dispose()
+    {
+        ProductService.ListChanged -= StateHasChanged;
+    }
+}

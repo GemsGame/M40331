@@ -1,0 +1,1329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0412\u0422\\M40331\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\pager.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\pager.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\pages\\products.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\herolist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\herolist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\herodetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\herodetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\routes.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\services\\apiproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\services\\apiproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\services\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|d:\\\u0432\u0442\\m40331\\m40331.domain\\m40331.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|solutionrelative:m40331.domain\\m40331.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\m40331.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\m40331.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\m40331.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\m40331.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\m40331.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\m40331.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|d:\\\u0432\u0442\\m40331\\m40331.blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CE6A818-0A60-4EB3-93E8-1892366E9A31}|M40331.Blazor\\M40331.Blazor.csproj|solutionrelative:m40331.blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\m40331.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\m40331.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\controllers\\heroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\controllers\\heroescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|d:\\\u0432\u0442\\m40331\\m40331.domain\\entities\\power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|solutionrelative:m40331.domain\\entities\\power.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|d:\\\u0432\u0442\\m40331\\m40331.domain\\entities\\heroindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|solutionrelative:m40331.domain\\entities\\heroindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\data\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\data\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\apiheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\apiheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\apipowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\apipowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\iheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\iheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\memorypowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\memorypowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\memoryheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\memoryheroservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\services\\ipowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\services\\ipowerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\data\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\data\\dbinit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\_menupartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\_menupartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\_userinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\_userinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\migrations\\20260105200053_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\migrations\\20260105200053_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\apptempcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\apptempcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\admin\\pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\admin\\pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\controllers\\herocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\controllers\\herocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\controllers\\powercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\controllers\\powercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\hero\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\hero\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|d:\\\u0432\u0442\\m40331\\m40331.domain\\entities\\models\\responsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAEDC674-570E-484B-9EAC-D7283BD35BF8}|M40331.Domain\\M40331.Domain.csproj|solutionrelative:m40331.domain\\entities\\models\\responsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\properties\\servicedependencies.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|d:\\\u0432\u0442\\m40331\\m40331.ui\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F704D52D-F3D3-44BC-B4CF-A2645A651EE0}|M40331.UI\\M40331.UI.csproj|solutionrelative:m40331.ui\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|d:\\\u0432\u0442\\m40331\\m40331.api\\migrations\\20260107222233_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B47AA4DA-B292-49E8-B4CA-663668B6D080}|M40331.Api\\M40331.Api.csproj|solutionrelative:m40331.api\\migrations\\20260107222233_start.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 201,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "M40331.UI\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "M40331.UI\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-24T11:21:52.951Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pager.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pager.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Pager.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pager.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Pager.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T11:12:17.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Routes.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Routes.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Routes.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Routes.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Routes.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T09:52:06.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HeroDetails.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\HeroDetails.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\HeroDetails.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\HeroDetails.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\HeroDetails.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:44:12.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Products.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Pages\\Products.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Products.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Pages\\Products.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T19:46:14.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HeroList.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\HeroList.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\HeroList.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\HeroList.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\HeroList.razor",
+              "ViewState": "AgIAACwAAAAAAAAAAAAcwDwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T09:47:28.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Pages\\Weather.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Weather.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:59:07.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Pages\\Home.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T09:56:58.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\App.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\App.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\App.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T09:57:01.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\_Imports.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\_Imports.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\_Imports.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T10:46:34.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Error.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Error.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Pages\\Error.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Pages\\Error.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Pages\\Error.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-09T09:56:59.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiProductService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\ApiProductService.cs",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Services\\ApiProductService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\ApiProductService.cs",
+              "RelativeToolTip": "M40331.Blazor\\Services\\ApiProductService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwBgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T20:14:07.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Services\\IProductService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\IProductService.cs",
+              "RelativeToolTip": "M40331.Blazor\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAMwA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T20:11:39.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Program.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Program.cs",
+              "RelativeToolTip": "M40331.Blazor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T20:42:56.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Services\\ApiResponse.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Services\\ApiResponse.cs",
+              "RelativeToolTip": "M40331.Blazor\\Services\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T09:42:43.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "M40331.Domain.csproj",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\M40331.Domain.csproj",
+              "RelativeDocumentMoniker": "M40331.Domain\\M40331.Domain.csproj",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\M40331.Domain.csproj",
+              "RelativeToolTip": "M40331.Domain\\M40331.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-28T19:16:14.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Program.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Program.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Program.cs",
+              "RelativeToolTip": "M40331.Api\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAewCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T22:14:25.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "M40331.Api",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\M40331.Api.csproj",
+              "RelativeDocumentMoniker": "M40331.Api\\M40331.Api.csproj",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\M40331.Api.csproj",
+              "RelativeToolTip": "M40331.Api\\M40331.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T08:52:17.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "M40331.Blazor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\M40331.Blazor.csproj",
+              "RelativeDocumentMoniker": "M40331.Blazor\\M40331.Blazor.csproj",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\M40331.Blazor.csproj",
+              "RelativeToolTip": "M40331.Blazor\\M40331.Blazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T19:48:30.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "M40331.Api.csproj",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\M40331.Api.csproj",
+              "RelativeDocumentMoniker": "M40331.Api\\M40331.Api.csproj",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\M40331.Api.csproj",
+              "RelativeToolTip": "M40331.Api\\M40331.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-06T19:32:26.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "M40331.Blazor\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "M40331.Blazor\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T19:47:10.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "M40331.UI",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\M40331.UI.csproj",
+              "RelativeDocumentMoniker": "M40331.UI\\M40331.UI.csproj",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\M40331.UI.csproj",
+              "RelativeToolTip": "M40331.UI\\M40331.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-08T00:53:31.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HeroesController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Controllers\\HeroesController.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Controllers\\HeroesController.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Controllers\\HeroesController.cs",
+              "RelativeToolTip": "M40331.Api\\Controllers\\HeroesController.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAASwM4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T00:55:00.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Program.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Program.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Program.cs",
+              "RelativeToolTip": "M40331.UI\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCQAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:05:58.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HeroIndexViewModel.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\HeroIndexViewModel.cs",
+              "RelativeDocumentMoniker": "M40331.Domain\\Entities\\HeroIndexViewModel.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\HeroIndexViewModel.cs",
+              "RelativeToolTip": "M40331.Domain\\Entities\\HeroIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:39:14.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Power.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\Power.cs",
+              "RelativeDocumentMoniker": "M40331.Domain\\Entities\\Power.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\Power.cs",
+              "RelativeToolTip": "M40331.Domain\\Entities\\Power.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T16:02:21.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "M40331.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:32:38.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DbInit.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Data\\DbInit.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Data\\DbInit.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Data\\DbInit.cs",
+              "RelativeToolTip": "M40331.Api\\Data\\DbInit.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAswIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T22:25:32.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApiHeroService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\ApiHeroService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\ApiHeroService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\ApiHeroService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\ApiHeroService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwAsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:21:03.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApiPowerService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\ApiPowerService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\ApiPowerService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\ApiPowerService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\ApiPowerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:21:49.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IHeroService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\IHeroService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\IHeroService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\IHeroService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\IHeroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T23:40:06.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MemoryPowerService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\MemoryPowerService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\MemoryPowerService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\MemoryPowerService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\MemoryPowerService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBUAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:54:36.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MemoryHeroService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\MemoryHeroService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\MemoryHeroService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\MemoryHeroService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\MemoryHeroService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:53:21.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IPowerService.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\IPowerService.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Services\\IPowerService.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Services\\IPowerService.cs",
+              "RelativeToolTip": "M40331.UI\\Services\\IPowerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T19:53:20.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "M40331.Api\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T19:33:12.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\WeatherForecast.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "M40331.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T00:13:02.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "M40331.Api\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "M40331.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T00:16:22.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DbInit.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\DbInit.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Data\\DbInit.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\DbInit.cs",
+              "RelativeToolTip": "M40331.UI\\Data\\DbInit.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:57:10.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "20260107222233_Start.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Migrations\\20260107222233_Start.cs",
+              "RelativeDocumentMoniker": "M40331.Api\\Migrations\\20260107222233_Start.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\Migrations\\20260107222233_Start.cs",
+              "RelativeToolTip": "M40331.Api\\Migrations\\20260107222233_Start.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T22:22:33.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "M40331.Api\\appsettings.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Api\\appsettings.json",
+              "RelativeToolTip": "M40331.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T21:29:57.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\appsettings.json",
+              "RelativeDocumentMoniker": "M40331.UI\\appsettings.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\appsettings.json",
+              "RelativeToolTip": "M40331.UI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T11:05:56.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T09:24:19.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "_MenuPartial.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_MenuPartial.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\_MenuPartial.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_MenuPartial.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\_MenuPartial.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T16:21:45.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "M40331.UI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T19:11:28.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Data\\ApplicationUser.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "M40331.UI\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T15:14:32.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:52:03.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T20:01:19.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAWwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:01:20.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_UserInfo.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_UserInfo.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\_UserInfo.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_UserInfo.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\_UserInfo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T17:45:46.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "M40331.UI\\ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "M40331.UI\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-06T12:31:53.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-06T12:32:14.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:51:55.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260105200053_Init.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Migrations\\20260105200053_Init.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Migrations\\20260105200053_Init.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Migrations\\20260105200053_Init.cs",
+              "RelativeToolTip": "M40331.UI\\Migrations\\20260105200053_Init.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T20:00:53.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "M40331.UI\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAvwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T20:02:58.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AppTempContext.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\AppTempContext.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\AppTempContext.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\AppTempContext.cs",
+              "RelativeToolTip": "M40331.UI\\AppTempContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T13:56:38.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T14:46:49.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T20:01:16.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T20:01:17.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-04T20:01:19.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml.cs",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:01:19.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Details.cshtml.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Details.cshtml.cs",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:01:18.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml.cs",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:01:18.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml.cs",
+              "RelativeToolTip": "M40331.UI\\Areas\\Admin\\Pages\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:01:17.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "HeroController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\HeroController.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Controllers\\HeroController.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\HeroController.cs",
+              "RelativeToolTip": "M40331.UI\\Controllers\\HeroController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwBgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T14:36:15.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "M40331.UI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:05:21.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "PowerController.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\PowerController.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Controllers\\PowerController.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Controllers\\PowerController.cs",
+              "RelativeToolTip": "M40331.UI\\Controllers\\PowerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T15:51:02.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Hero\\Index.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Hero\\Index.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Hero\\Index.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Hero\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T14:23:18.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "M40331.UI\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "M40331.UI\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T14:40:56.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ResponseData.cs",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\Models\\ResponseData.cs",
+              "RelativeDocumentMoniker": "M40331.Domain\\Entities\\Models\\ResponseData.cs",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.Domain\\Entities\\Models\\ResponseData.cs",
+              "RelativeToolTip": "M40331.Domain\\Entities\\Models\\ResponseData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T19:29:03.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T11:10:19.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "libman.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\libman.json",
+              "RelativeDocumentMoniker": "M40331.UI\\libman.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\libman.json",
+              "RelativeToolTip": "M40331.UI\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T11:05:57.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "M40331.UI\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "M40331.UI\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-28T09:28:48.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "serviceDependencies.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Properties\\serviceDependencies.json",
+              "RelativeDocumentMoniker": "M40331.UI\\Properties\\serviceDependencies.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Properties\\serviceDependencies.json",
+              "RelativeToolTip": "M40331.UI\\Properties\\serviceDependencies.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-03T14:47:16.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "M40331.UI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "M40331.UI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAMBdwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T11:06:38.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T14:46:50.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "M40331.UI\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-03T14:46:06.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "M40331.UI\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\\u0412\u0422\\M40331\\M40331.UI\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "M40331.UI\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-28T10:52:04.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

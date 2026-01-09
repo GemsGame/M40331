@@ -1,0 +1,57 @@
+﻿@page
+@model M40331.UI.Areas.Admin.Pages.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Hero</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Hero.Id" />
+            <div class="form-group">
+                <label asp-for="Hero.Name" class="control-label"></label>
+                <input asp-for="Hero.Name" class="form-control" />
+                <span asp-validation-for="Hero.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Hero.NormalizedName" class="control-label"></label>
+                <input asp-for="Hero.NormalizedName" class="form-control" />
+                <span asp-validation-for="Hero.NormalizedName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Hero.Description" class="control-label"></label>
+                <input asp-for="Hero.Description" class="form-control" />
+                <span asp-validation-for="Hero.Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Hero.Image" class="control-label"></label>
+                <input asp-for="Hero.Image" class="form-control" />
+                <span asp-validation-for="Hero.Image" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Hero.PowerId" class="control-label"></label>
+                <input asp-for="Hero.PowerId" class="form-control" />
+                <span asp-validation-for="Hero.PowerId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Hero.powerRate" class="control-label"></label>
+                <input asp-for="Hero.powerRate" class="form-control" />
+                <span asp-validation-for="Hero.powerRate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+

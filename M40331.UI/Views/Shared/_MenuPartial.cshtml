@@ -1,0 +1,47 @@
+﻿@{
+
+    var controller = ViewContext.RouteData.Values["controller"]
+        ?.ToString()
+        ?.ToLower()
+        ?? string.Empty;
+    var area = ViewContext.RouteData.Values["area"]
+      ?.ToString()
+      ?.ToLower()
+      ?? string.Empty;
+}
+
+
+<!-- Навигация -->
+      <nav class="hidden md:flex space-x-8 items-center">
+        <a asp-controller="home" asp-action="index" class="hover:text-blue-600 font-medium @(controller=="home"?"text-blue-600":"text-gray-700")">Lab1</a>
+        <a asp-controller="hero" asp-action="index" class="hover:text-blue-600 font-medium @(controller=="hero"?"text-blue-600":"text-gray-700")">Каталог героев</a>
+
+        <!-- Выпадающее меню -->
+        <div class="relative">
+          <button id="dropdownButton" asp-area="admin" asp-page="/index"
+                  class="hover:text-blue-600 font-medium flex items-center @(area=="admin"?"text-blue-600":"text-gray-700")">
+            Администрирование
+            <svg class="ml-1 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 9l-7 7-7-7"/>
+            </svg>
+          </button>
+          <div id="dropdownMenu"
+               class="absolute hidden bg-white shadow-lg rounded-md mt-2 w-40">
+            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Веб‑разработка</a>
+            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Дизайн</a>
+            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Консалтинг</a>
+          </div>
+        </div>
+
+        <a href="#" class="text-gray-700 hover:text-blue-600 font-medium">Контакты</a>
+
+        <!-- Корзина -->
+        <a asp-controller="cart" asp-action="index" class="text-gray-700 hover:text-blue-600 font-medium flex items-center">
+          <svg class="h-5 w-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.6 8h13.2L17 13H7z"/>
+          </svg>
+          Корзина
+        </a>
+      </nav>

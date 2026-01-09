@@ -1,0 +1,90 @@
+﻿@page "/products"
+@using M40331.Blazor.Services
+@rendermode InteractiveServer
+@inject ILogger<Products> Logger
+
+<PageTitle>Герои</PageTitle>
+
+<h1>Список героев</h1>
+
+<div class="d-flex flex-column gap-3">
+    <!-- Список героев -->
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h5 class="card-title mb-0">Список героев</h5>
+        </div>
+        <div class="card-body">
+            <CascadingValue Value="ProductService">
+                <HeroList HeroSelected="@OnHeroSelected" />
+                <Pager/>
+            </CascadingValue>
+        </div>
+    </div>
+
+    <!-- Детали героя -->
+    @if (SelectedHero != null)
+    {
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="card-title mb-0">
+                        Детали героя
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <HeroDetails Hero="SelectedHero" />
+                </div>
+            </div>
+    }
+    else
+    {
+            <div class="card">
+                <div class="card-body text-center py-5">
+                    <div class="alert alert-info mb-0">
+                        <h5>👈 Выберите героя</h5>
+                        <p class="mb-0">Нажмите кнопку "Подробно" в таблице выше, чтобы увидеть детальную информацию</p>
+                    </div>
+                </div>
+            </div>
+    }
+</div>
+
+@code {
+    [Inject]
+    IProductService<Domain.Entities.Hero> ProductService { get; set; }
+
+    private Domain.Entities.Hero? SelectedHero { get; set; }
+
+    private void OnHeroSelected(int id)
+    {
+        Console.WriteLine($"Products: Выбран герой с ID: {id}");
+
+        // Ищем героя в списке
+        SelectedHero = ProductService.Products?.FirstOrDefault(h => h.Id == id);
+
+        if (SelectedHero == null)
+        {
+            Console.WriteLine($"Герой с ID {id} не найден");
+        }
+        else
+        {
+            Console.WriteLine($"Найден герой: {SelectedHero.Name}");
+        }
+
+        StateHasChanged();
+    }
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            Console.WriteLine("Products: Загрузка данных...");
+            await ProductService.GetProducts(1, 3);
+            Console.WriteLine("Products: Данные загружены");
+        }
+        catch (Exception ex)
+        {
+            Logger.LogError(ex, "Ошибка при загрузке героев");
+            Console.WriteLine($"Ошибка: {ex.Message}");
+        }
+    }
+}

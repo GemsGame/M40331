@@ -1,0 +1,62 @@
+﻿@page
+@model M40331.UI.Areas.Admin.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1 class="text-3xl font-bold mb-6 text-gray-800">Index</h1>
+
+<p class="mb-4">
+    <a asp-page="Create" 
+       class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700 transition">
+       Create New
+    </a>
+</p>
+
+<table class="min-w-full border border-gray-200 shadow-md rounded-lg overflow-hidden">
+    <thead class="bg-gray-100">
+        <tr>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].Name)
+            </th>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].NormalizedName)
+            </th>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].Description)
+            </th>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].Image)
+            </th>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].PowerId)
+            </th>
+            <th class="px-4 py-2 text-left text-sm font-semibold text-gray-700">
+                @Html.DisplayNameFor(model => model.Hero[0].powerRate)
+            </th>
+            <th class="px-4 py-2"></th>
+        </tr>
+    </thead>
+    <tbody class="divide-y divide-gray-200">
+        @foreach (var item in Model.Hero)
+        {
+            <tr class="hover:bg-gray-50 transition">
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.Name)</td>
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.NormalizedName)</td>
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.Description)</td>
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.Image)</td>
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.PowerId)</td>
+                <td class="px-4 py-2">@Html.DisplayFor(modelItem => item.powerRate)</td>
+                <td class="px-4 py-2 space-x-2">
+                    <a asp-page="./Edit" asp-route-id="@item.Id" 
+                       class="text-blue-600 hover:underline">Edit</a>
+                    <a asp-page="./Details" asp-route-id="@item.Id" 
+                       class="text-green-600 hover:underline">Details</a>
+                    <a asp-page="./Delete" asp-route-id="@item.Id" 
+                       class="text-red-600 hover:underline">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

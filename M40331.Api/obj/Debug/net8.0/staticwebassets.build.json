@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "mMILPqBdgiAdgDfWYW+t7DZDZ02GIxrRfqM67Y/8Hw8=",
+  "Source": "M40331.Api",
+  "BasePath": "_content/M40331.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "M40331.Api\\wwwroot",
+      "Source": "M40331.Api",
+      "ContentRoot": "D:\\ВТ\\M40331\\M40331.Api\\wwwroot\\",
+      "BasePath": "_content/M40331.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\ВТ\\M40331\\M40331.Blazor\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\M40331.Blazor.bundle.scp.css",
+      "PackagePath": "staticwebassets\\M40331.Blazor.dg29g8mk4d.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\ВТ\\M40331\\M40331.Blazor\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "D:\\ВТ\\M40331\\M40331.Blazor\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\ВТ\\M40331\\M40331.Blazor\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\ВТ\\M40331\\M40331.Blazor\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.M40331.Blazor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.M40331.Blazor.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.M40331.Blazor.props",
+      "PackagePath": "build\\M40331.Blazor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.M40331.Blazor.props",
+      "PackagePath": "buildMultiTargeting\\M40331.Blazor.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.M40331.Blazor.props",
+      "PackagePath": "buildTransitive\\M40331.Blazor.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
